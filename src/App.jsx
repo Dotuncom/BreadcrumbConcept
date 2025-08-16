@@ -4,6 +4,7 @@ import Breadcrumb from './components/Breadcrumb'
 import ProductListing from './pages/ProductListing'
 import ProductDetails from './pages/ProductDetails'
 import Home from './pages/Home'
+import ProductCategory from './pages/ProductCategory'
 
 const App = () => {
   
@@ -15,10 +16,13 @@ const App = () => {
         <Route path='/' element={<Home/>} />
         <Route path='/products' element={<ProductListing/>}/>
         <Route path='/products/:productId' element={<ProductDetails/>}/>
+        <Route path='/category/:categoryName' element={<ProductCategory/>}/>
+        
       </Routes>
       {/* breadcrum */}
     </div>
     </BrowserRouter>
+
     
   )
 }

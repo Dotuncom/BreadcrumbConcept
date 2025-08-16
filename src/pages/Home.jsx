@@ -33,6 +33,7 @@ const Home = () => {
                     trendingProducts.map((product)=>(
                         <ProductCard
                         key={product.id}
+                        productId={product.id}
                         productImage={product.thumbnail}
                         productTitle={product.title}
                         productPrice={product.price}
